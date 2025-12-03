@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2020/10/23 08:37:41.000.602,=C:\Users\yls\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2021/02/02 17:02:53.000.645,=C:\Users\yls\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2021/02/02 17:03:39.000.663,C:\Users\yls\Documents\RAD Studio\Projects\Unit1.dfm=E:\yang\projects\杨良山\下载宁夏日报客户端头条新闻工具\Unit1.dfm</Transaction>
+    <Transaction>2021/02/02 17:03:39.000.663,C:\Users\yls\Documents\RAD Studio\Projects\Unit1.pas=E:\yang\projects\杨良山\下载宁夏日报客户端头条新闻工具\Unit1.pas</Transaction>
+    <Transaction>2021/02/02 17:03:45.000.567,C:\Users\yls\Documents\RAD Studio\Projects\Project1.dproj=E:\yang\projects\杨良山\下载宁夏日报客户端头条新闻工具\下载宁夏日报客户端头条新闻工具.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
